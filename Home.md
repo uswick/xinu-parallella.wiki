@@ -22,7 +22,7 @@ goto top level directory
 
 * connect a serial console/terminal emulator with baud rate 115200
 
-`ie:- picocom --b 115200 /dev/tty.usb1421`
+  `ie:- picocom --b 115200 /dev/tty.usb1421`
 
 
 * power on Zynq baseboard
