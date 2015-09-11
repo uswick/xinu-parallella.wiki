@@ -14,4 +14,10 @@ goto top level directory
 
 ## How to run
 * prepare a SD card for booting Xinu
-* connect a serial console/terminal emulator
+  -create/download BOOT.bin for the baseboard (This contains FSBL, bitstream (optional - for FPGA init), and secondary bootloader such as u-boot which should setup Xinu to boot from sdcard- look @ boot/uEnv.txt) 
+  -copy xinu.boot to SD card
+
+* connect a serial console/terminal emulator with baud rate 115200
+ie:- picocom --b 115200 /dev/tty.usb1421
+
+* power on Zynq baseboard
