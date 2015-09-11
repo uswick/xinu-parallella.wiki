@@ -1,6 +1,6 @@
 # Xinu for Paralella
 
-This is the xinu os porting for Xilinx zynq-a9 platform (parallella) baseboard. 
+This is the xinu os porting for Xilinx zynq-a9 platform (zedboard/parallella) baseboard. 
 
 
 ## How to build
