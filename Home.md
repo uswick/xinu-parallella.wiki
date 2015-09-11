@@ -10,22 +10,8 @@ goto top level directory
 * `cd config`
 * `make`
 * `cd ..`
-* `make PLATFORM=arm-xilinx`
+* `make PLATFORM=arm-xilinx COMPILER_ROOT=path/to/arm-none-eabi-`
 
-
-## How to run in QEMU
-
-`qemu-system-arm -M xilinx-zynq-a9 -m 128M -nographic -cpu cortex-a9  -kernel xinu.boot`
-
-## How to run in QEMU with GDB
-
-### open gdb socket
-`qemu-system-arm -M xilinx-zynq-a9 -m 128M -nographic -cpu cortex-a9  -kernel xinu.boot -S -gdb tcp::5556 xinu.elf`
-
-### run gdb
-`arm-none-eabi-gdb xinu.elf `
-
-### connect gdb client
-`target remote :5556`
-
-happy debugging !
+## How to run
+* prepare a SD card for booting Xinu
+* connect a serial console/terminal emulator
