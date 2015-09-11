@@ -15,7 +15,7 @@ goto top level directory
 ## How to run
 * prepare a SD card for booting Xinu
 
-  `create/download BOOT.bin for the baseboard (This contains FSBL, bitstream (optional - for FPGA init), and secondary bootloader such as u-boot which should setup Xinu to boot from sdcard - see @ boot/uEnv.txt) `
+  `create/download BOOT.bin for the baseboard (This contains FSBL, bitstream (optional - for FPGA init), and secondary bootloader such as u-boot which should setup Xinu to boot from a sdcard or other flash devices like QSPI/NAND - see @boot/uEnv.txt) `
 
   `copy xinu.boot to SD card`
 
